@@ -104,7 +104,10 @@ function ContractProject({ project }: ContractProps) {
       }]} />
       <div className="text-center my-4">
         <h3>Need help with an existing website?</h3>
-        <Link className="btn btn-primary btn-lg" href="/hire/">Tell me about your project</Link>
+        <Link className="btn btn-primary btn-lg" href="/services/ongoing-website-development/">
+          Explore ongoing support
+        </Link>
+        <p><Link href="/hire/">Tell me about your project</Link></p>
       </div>
     </Layout>
   );

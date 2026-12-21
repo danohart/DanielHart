@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import React from 'react';
-import { Row, Col, Button } from 'react-bootstrap';
+import { Row, Col } from 'react-bootstrap';
 import { getYearsOfExperience } from '../utils/yearsOfExperience';
 
 const Header = () => {
@@ -14,9 +14,9 @@ const Header = () => {
               Daniel Hart
               <br />
               <div className="header-role">
-                Front-end developer for websites
+                Senior front-end developer
                 <br />
-                and eCommerce brands. {years}+&nbsp;years.
+                for agencies and teams. {years}+&nbsp;years.
               </div>
             </Link>
           </h1>
@@ -27,22 +27,21 @@ const Header = () => {
               lg={{ span: 8, offset: 2 }}
             >
               <h2>
-                Your store is making money. Slow mobile pages and broken
-                tracking are costing you some of&nbsp;it.
+                I build new websites and pick up where your last developer left off.
               </h2>
               <div className="subtext">
-                I find where mobile shoppers drop off and where your data stops
-                matching reality, then fix it. On eCommerce sites I&apos;ve worked
-                on, that meant 50% faster mobile loads and 40%
-                more&nbsp;checkouts.
+                I work with designers and in-house teams to turn Figma files into
+                responsive websites, add features to existing sites and make content
+                easier to publish. Need a developer you can come back to each month?
+                I offer ongoing support on retainer.
                 <Row>
                   <Col>
-                    <Button size="lg" variant="primary">
-                      <Link href="/audit">Get a Store Audit</Link>
-                    </Button>
-                    <Button size="lg" variant="secondary inverse">
-                      <Link href="/work">View Case Studies</Link>
-                    </Button>
+                    <Link className="btn btn-lg btn-primary" href="/services/ongoing-website-development/">
+                      Ongoing Support
+                    </Link>
+                    <Link className="btn btn-lg btn-secondary inverse" href="/work/">
+                      View Case Studies
+                    </Link>
                   </Col>
                 </Row>
               </div>

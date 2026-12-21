@@ -35,10 +35,10 @@ const Benefits = () => (
       </Row>
       {/* {benefitsIcon(faBarcode)} */}
       <Col className="benefits-description">
-        <h3>Faster Mobile Checkout</h3>
+        <h3>From Figma to Code</h3>
         <p>
-          I audit and cut the client-side bloat slowing down your product pages
-          and&nbsp;checkout.
+          I build custom React sites and reusable components that stay true
+          to the design across screen sizes.
         </p>
       </Col>
     </Col>
@@ -55,10 +55,10 @@ const Benefits = () => (
       </Row>
       {/* {benefitsIcon(faCodeBranch)} */}
       <Col className="benefits-description">
-        <h3>Tracking You Can Trust</h3>
+        <h3>Website Audits</h3>
         <p>
-          I fix GA4, Klaviyo, and attribution gaps so your ad and email
-          decisions are based on real&nbsp;numbers.
+          I check accessibility, speed and how search engines and AI crawlers
+          read your content. You get a prioritized list of fixes.
         </p>
       </Col>
     </Col>
@@ -75,10 +75,10 @@ const Benefits = () => (
       </Row>
       {/* {benefitsIcon(faCode)} */}
       <Col className="benefits-description">
-        <h3>A Leaner Stack</h3>
+        <h3>eCommerce Development</h3>
         <p>
-          Extra apps and plugins add weight. I cut the ones that aren&apos;t
-          earning their&nbsp;keep.
+          I improve product pages and mobile checkouts, then check that
+          analytics capture the steps shoppers take.
         </p>
       </Col>
     </Col>

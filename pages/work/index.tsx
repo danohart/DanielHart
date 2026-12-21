@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { contractCards } from '../../content/contracts';
 import Layout from '../../components/layout';
 import Work from '../../components/work';
@@ -32,6 +33,7 @@ const WorkPage: React.FC<WorkPageProps> = ({ portfolioItems }) => {
         each client. I take their Figma files, learn how the existing site works
         and build components that fit the codebase and the way editors publish.
       </p>
+      <p><Link href="/services/ongoing-website-development/">How I work on an ongoing retainer</Link></p>
       <Work pages={contractCards} />
       <h2 className="mt-5">More Case Studies</h2>
       <Work pages={portfolioItems} />
