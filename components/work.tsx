@@ -1,11 +1,13 @@
 import React from 'react';
-import { Row, Col, Badge, Button } from 'react-bootstrap';
+import { Row, Col, Badge } from 'react-bootstrap';
+import Link from 'next/link';
 import Image from 'next/image';
 
 export interface WorkItem {
   title: string;
   description: string;
   image: string;
+  caseStudy?: string;
   url?: string;
   tags: string[];
 }
@@ -30,12 +32,20 @@ const Work: React.FC<WorkProps> = ({ pages }) => {
                   alt={page.title}
                   sizes="(max-width: 767px) 100vw, 50vw"
                 />
-                {page.url && (
+                {(page.caseStudy || page.url) && (
                   <Row className="card-button">
                     <Col className='d-flex justify-content-center'>
-                      <Button className="btn btn-primary" size="lg">
-                        <a href={page.url} target="_blank" rel="noopener noreferrer">View Project</a>
-                      </Button>
+                      {page.caseStudy ? (
+                        <Link className="btn btn-primary btn-lg" href={page.caseStudy}
+                          aria-label={`View case study for ${page.title}`}>
+                          View Case Study
+                        </Link>
+                      ) : (
+                        <a className="btn btn-primary btn-lg" href={page.url}
+                          target="_blank" rel="noopener noreferrer">
+                          View Project
+                        </a>
+                      )}
                     </Col>
                   </Row>
                 )}

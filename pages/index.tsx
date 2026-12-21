@@ -1,3 +1,4 @@
+import { contractCards } from '../content/contracts';
 import React from 'react';
 import Link from 'next/link';
 import Layout from '../components/layout';
@@ -33,6 +34,9 @@ const Home: React.FC<HomePageProps> = ({ featuredWork }) => {
       'Frontend performance engineering and analytics reliability for eCommerce and growth-stage brands.',
     url: 'https://danielhart.co',
     knowsAbout: [
+      'WordPress',
+      'Craft CMS',
+      'Technical SEO',
       'eCommerce',
       'Core Web Vitals',
       'Frontend Performance',
@@ -69,6 +73,15 @@ const Home: React.FC<HomePageProps> = ({ featuredWork }) => {
       <Validators />
       {CTA}
       <Benefits />
+      <h2>Recent Contract Work</h2>
+      <p className="lead">
+        Need someone to pick up an existing WordPress or Craft CMS site?
+        I work directly with designers to turn Figma files into working components.
+      </p>
+      <Work pages={contractCards.slice(0, 2)} />
+      <p className="text-center my-4">
+        <Link href="/work/" className="btn btn-primary btn-lg">View All Work</Link>
+      </p>
       <Work pages={featuredWork} />
       {CTA}
     </Layout>

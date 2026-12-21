@@ -28,6 +28,7 @@ export const getStaticProps: GetStaticProps<HirePageProps> = async () => {
     { value: 'Platform Migration', label: 'Platform Migration' },
     { value: 'Analytics & Data Layer', label: 'Analytics & Data Layer' },
     { value: 'Fractional Tech Retainer', label: 'Fractional Tech Retainer' },
+    { value: 'Contract Development', label: 'Contract Development & CMS Support' },
     { value: 'Other', label: 'Other' },
   ];
 
