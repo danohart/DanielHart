@@ -1,3 +1,4 @@
+import { contractCards } from '../content/contracts';
 import React from 'react';
 import Link from 'next/link';
 import Layout from '../components/layout';
@@ -28,11 +29,16 @@ const Home: React.FC<HomePageProps> = ({ featuredWork }) => {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Daniel Hart',
-    jobTitle: 'Fractional Tech Partner',
+    jobTitle: 'Senior Front-End Developer',
     description:
-      'Frontend performance engineering and analytics reliability for eCommerce and growth-stage brands.',
+      'Ongoing website development, custom React and eCommerce work for agencies and in-house teams.',
     url: 'https://danielhart.co',
     knowsAbout: [
+      'React',
+      'Accessibility',
+      'WordPress',
+      'Craft CMS',
+      'Technical SEO',
       'eCommerce',
       'Core Web Vitals',
       'Frontend Performance',
@@ -45,7 +51,7 @@ const Home: React.FC<HomePageProps> = ({ featuredWork }) => {
   const CTA = (
     <Row>
       <Col className="text-center m-4">
-        <h3>Ready to eliminate the technical friction costing you conversions?</h3>
+        <h3>Looking for a developer you can work with every month?</h3>
         <Button variant="primary" size="lg">
           <Link href="/hire">Start the Conversation</Link>
         </Button>
@@ -56,9 +62,9 @@ const Home: React.FC<HomePageProps> = ({ featuredWork }) => {
   return (
     <Layout>
       <SEO
-        title="Daniel Hart | eCommerce Front-End Developer"
+        title="Daniel Hart | Senior Front-End Developer in Chicago"
         absoluteTitle
-        description="Frontend performance engineering and analytics reliability for eCommerce and growth-stage brands. I eliminate the technical friction leaking mobile conversions and corrupting your data."
+        description="Chicago-based freelance developer for custom React sites, eCommerce and ongoing WordPress and Craft CMS support. Available for agency and in-house retainers."
       />
       <script
         type="application/ld+json"
@@ -69,6 +75,16 @@ const Home: React.FC<HomePageProps> = ({ featuredWork }) => {
       <Validators />
       {CTA}
       <Benefits />
+      <p className="text-center"><Link href="/services/">Explore my services</Link> · <Link href="/audit/">Get a store audit</Link></p>
+      <h2>Recent Contract Work</h2>
+      <p className="lead">
+        I’m often the sole developer on a client project. I follow the conventions
+        already in place so the next developer can find and extend my work.
+      </p>
+      <Work pages={contractCards.slice(0, 2)} />
+      <p className="text-center my-4">
+        <Link href="/work/" className="btn btn-primary btn-lg">View All Work</Link>
+      </p>
       <Work pages={featuredWork} />
       {CTA}
     </Layout>

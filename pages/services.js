@@ -56,27 +56,23 @@ export default function Services() {
     },
   ];
 
-  const notFor = [
-    'Founders who want to move fast and fix it later',
-    'Projects where "good enough" is the actual standard',
-    'Teams that treat performance as a launch-day checkbox',
-  ];
-
   return (
     <Layout>
       <SEO
-        title="Fractional Tech Services"
-        description="Frontend performance engineering, analytics integrity, and fractional tech leadership for eCommerce and growth-stage brands. Three engagement pillars, zero fluff."
+        title="Front-End Development & Website Services"
+        description="Monthly website development, React and eCommerce projects, performance optimization and technical leadership for agencies and in-house teams."
       />
 
       <Row className="mb-5">
         <Col>
           <h1>How I Work</h1>
           <p className="lead">
-            I don&apos;t sell hours or deliverables. I own outcomes. Every engagement
-            maps to one of three pillars — each one tied directly to a business
-            metric your team already cares about.
+            I work with agencies and in-house teams that need a senior developer
+            for recurring updates, a single project or a few hours of help.
           </p>
+          <Link href="/services/ongoing-website-development/">
+            Explore ongoing development and monthly retainers
+          </Link>
         </Col>
       </Row>
 
@@ -127,30 +123,19 @@ export default function Services() {
 
       <Row className="mb-5">
         <Col xs={12}>
-          <h2 className="mb-3">Who this is NOT for</h2>
+          <h2 className="mb-3">Have a designer who needs a developer?</h2>
           <p>
-            I work best with teams that already believe performance and data
-            quality are business priorities — not afterthoughts. This probably
-            isn&apos;t a fit if:
-          </p>
-          <ul>
-            {notFor.map((item, i) => (
-              <li key={i}>{item}</li>
-            ))}
-          </ul>
-          <p>
-            If that&apos;s not you,{' '}
-            <Link href="/hire">let&apos;s talk.</Link>
+            I can work directly from your Figma files and handle implementation
+            through deployment. See my <Link href="/work/">recent contract work</Link>.
           </p>
         </Col>
       </Row>
 
       <Row className="text-center py-5 rounded">
         <Col>
-          <h2>Ready to move the metrics that matter?</h2>
+          <h2>What would you like to change?</h2>
           <p className="mb-4">
-            Tell me about the technical friction costing your team the most
-            right now.
+            Send me your site and the first thing you want to tackle.
           </p>
           <Button size="lg" variant="primary">
             <Link href="/hire">

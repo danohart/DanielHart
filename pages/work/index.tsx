@@ -1,3 +1,5 @@
+import Link from 'next/link';
+import { contractCards } from '../../content/contracts';
 import Layout from '../../components/layout';
 import Work from '../../components/work';
 import SEO from '../../components/seo';
@@ -22,15 +24,18 @@ const WorkPage: React.FC<WorkPageProps> = ({ portfolioItems }) => {
   return (
     <Layout>
       <SEO
-        title="Case Studies"
-        description="eCommerce and growth-stage brand case studies. Platform migrations, performance overhauls, and subscription architecture — each one tied to a business outcome."
+        title="Contract Development & Case Studies"
+        description="Explore Daniel Hart’s WordPress, Craft CMS and NPR Grove development work, from Figma components and technical SEO to eCommerce migrations."
       />
-      <h1>Case Studies</h1>
+      <h1>Recent Contract Work</h1>
       <p className="lead mb-4">
-        Every engagement starts with a business problem, not a technology
-        choice. Here&apos;s how I&apos;ve moved the metrics that matter for eCommerce,
-        subscription, and enterprise brands.
+        I usually work as the sole developer alongside the designer assigned to
+        each client. I take their Figma files, learn how the existing site works
+        and build components that fit the codebase and the way editors publish.
       </p>
+      <p><Link href="/services/ongoing-website-development/">How I work on an ongoing retainer</Link></p>
+      <Work pages={contractCards} />
+      <h2 className="mt-5">More Case Studies</h2>
       <Work pages={portfolioItems} />
     </Layout>
   );

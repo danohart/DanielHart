@@ -24,19 +24,24 @@ interface HirePageProps {
 export const getStaticProps: GetStaticProps<HirePageProps> = async () => {
   const projectOptions: ProjectOption[] = [
     { value: '', label: 'Select' },
+    { value: 'Monthly Development Retainer', label: 'Monthly Development Retainer' },
+    { value: 'React & eCommerce', label: 'React & eCommerce Development' },
+    { value: 'Website Audit', label: 'SEO, AI Search or Accessibility Audit' },
     { value: 'Frontend Performance Audit', label: 'Frontend Performance Audit' },
     { value: 'Platform Migration', label: 'Platform Migration' },
     { value: 'Analytics & Data Layer', label: 'Analytics & Data Layer' },
     { value: 'Fractional Tech Retainer', label: 'Fractional Tech Retainer' },
+    { value: 'Contract Development', label: 'Contract Development & CMS Support' },
     { value: 'Other', label: 'Other' },
   ];
 
   const budgetOptions: BudgetOption[] = [
     { value: '', label: 'Select' },
+    { value: 'Retainer (monthly)', label: 'Retainer (monthly)' },
+    { value: 'Hourly', label: 'Hourly' },
     { value: '$5,000–$15,000', label: '$5,000–$15,000' },
     { value: '$15,000–$30,000', label: '$15,000–$30,000' },
     { value: '$30,000–$60,000', label: '$30,000–$60,000' },
-    { value: 'Retainer (monthly)', label: 'Retainer (monthly)' },
     { value: "Let's talk", label: "Let's talk" },
   ];
 
@@ -99,15 +104,14 @@ const Hire: React.FC<HirePageProps> = ({ projectOptions, budgetOptions }) => {
     <Layout>
       <SEO
         title="Work With Daniel Hart"
-        description="Start a conversation about frontend performance, analytics integrity, or fractional tech leadership. Let's scope your engagement."
+        description="Talk to Daniel Hart about monthly retainers, agency support, website audits and individual development projects."
       />
       <div>
         <h1>Let&apos;s Work Together</h1>
         <p>
-          Tell me about the technical friction costing your team the most right
-          now. I&apos;ll respond within one business day with an honest take on
-          whether I&apos;m the right fit — and what a scoped engagement would look
-          like.
+          Tell me about your site and what you’d like to change. I’ll respond
+          within one business day to discuss a monthly retainer, an individual
+          project or hourly support.
         </p>
         <Row>
           <Col
@@ -185,7 +189,7 @@ const Hire: React.FC<HirePageProps> = ({ projectOptions, budgetOptions }) => {
                   as="textarea"
                   rows={4}
                   name="message"
-                  placeholder="What's the technical friction costing you the most right now?"
+                  placeholder="What’s your website URL and what would you like to tackle first?"
                   {...bindInfo}
                 />
               </Form.Group>
