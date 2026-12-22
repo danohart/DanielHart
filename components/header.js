@@ -29,14 +29,11 @@ export default function Header() {
           <figure className="snapshot">
             <Image priority src="/about.jpg" width={600} height={800} sizes="(max-width: 991px) 320px, 420px"
               alt="Daniel Hart at the Belmont L station in Chicago" />
-            <figcaption>Belmont Station, Chicago
+            <figcaption>Chicago &apos;L&apos; Blue Line
               <svg viewBox="0 0 100 24" aria-hidden="true">
                 {[0, 25, 50, 75].map(x => <path key={x} transform={`translate(${x})`} fill="currentColor" d="M12 0l3 8 8-2-6 6 6 6-8-2-3 8-3-8-8 2 6-6-6-6 8 2Z" />)}
               </svg>
             </figcaption>
-            <svg className="rays" viewBox="0 0 90 90" fill="none" stroke="currentColor" strokeLinecap="round" strokeWidth="8" aria-hidden="true">
-              <path d="M10 46L25 6M36 58L74 21M48 80L86 70" />
-            </svg>
           </figure>
         </Col>
       </Row>
