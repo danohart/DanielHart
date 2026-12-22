@@ -14,6 +14,7 @@ const Footer = () => (
         <Col>
           <Link href="/hire">Work With Me</Link>
         </Col>
+        <Col><Link href="/places/">Places</Link></Col>
         <Col>
           <Link href="/work">See My Work</Link>
         </Col>

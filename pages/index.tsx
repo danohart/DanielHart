@@ -1,30 +1,15 @@
+import Arrow from '../components/arrow';
 import { contractCards } from '../content/contracts';
 import React from 'react';
 import Link from 'next/link';
 import Layout from '../components/layout';
-import { Row, Col, Button } from 'react-bootstrap';
+import { Row, Col } from 'react-bootstrap';
 import Header from '../components/header';
 import Validators from '../components/validators';
 import Benefits from '../components/benefits';
-import Work from '../components/work';
+import Image from 'next/image';
 import SEO from '../components/seo';
-import { workContent } from '../content/work';
-import { GetStaticProps } from 'next';
-
-interface HomePageProps {
-  featuredWork: typeof workContent.sites;
-}
-
-export const getStaticProps: GetStaticProps<HomePageProps> = async () => {
-  return {
-    props: {
-      featuredWork: workContent.sites,
-    },
-    revalidate: 60 * 60 * 24 * 7,
-  };
-};
-
-const Home: React.FC<HomePageProps> = ({ featuredWork }) => {
+const Home = () => {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
@@ -48,17 +33,6 @@ const Home: React.FC<HomePageProps> = ({ featuredWork }) => {
     ],
   };
 
-  const CTA = (
-    <Row>
-      <Col className="text-center m-4">
-        <h3>Looking for a developer you can work with every month?</h3>
-        <Button variant="primary" size="lg">
-          <Link href="/hire">Start the Conversation</Link>
-        </Button>
-      </Col>
-    </Row>
-  );
-
   return (
     <Layout>
       <SEO
@@ -73,20 +47,32 @@ const Home: React.FC<HomePageProps> = ({ featuredWork }) => {
 
       <Header />
       <Validators />
-      {CTA}
       <Benefits />
-      <p className="text-center"><Link href="/services/">Explore my services</Link> · <Link href="/audit/">Get a store audit</Link></p>
-      <h2>Recent Contract Work</h2>
-      <p className="lead">
-        I’m often the sole developer on a client project. I follow the conventions
-        already in place so the next developer can find and extend my work.
-      </p>
-      <Work pages={contractCards.slice(0, 2)} />
-      <p className="text-center my-4">
-        <Link href="/work/" className="btn btn-primary btn-lg">View All Work</Link>
-      </p>
-      <Work pages={featuredWork} />
-      {CTA}
+      <section className="home-block">
+        <p className="kicker">Selected work</p>
+        <h2>Recent projects</h2>
+        <Row className="g-4">
+          {contractCards.slice(0, 2).map(project => (
+            <Col key={project.title} md={6}>
+              <Link className="project-link" href={project.caseStudy}>
+                <Image width={600} height={400} src={project.image} alt=""
+                  sizes="(max-width: 767px) 100vw, 50vw" />
+                <h3>{project.title} <Arrow /></h3>
+                <p>{project.tags.join(' · ')}</p>
+              </Link>
+            </Col>
+          ))}
+        </Row>
+        <Link className="text-action" href="/work/">View all work <span aria-hidden="true">→</span></Link>
+      </section>
+      <section className="home-block">
+        <p className="kicker">Work with me</p>
+        <h2>What’s on your list?</h2>
+        <p>Tell me about the site you want to launch or the first thing you’d change on your current one.</p>
+        <Link className="btn btn-primary" href="/hire/">Start a conversation <Arrow /></Link>
+        <p className="mt-4">Hiring for your team? <Link href="/about/">Explore my experience</Link> or{' '}
+          <a href="https://www.linkedin.com/in/danohart/">connect on LinkedIn</a>.</p>
+      </section>
     </Layout>
   );
 };

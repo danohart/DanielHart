@@ -21,9 +21,6 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
 
   return (
     <>
-      <div className="morph3" />
-      <div className="morph" />
-      <div className="morph2" />
       <Container>
         <Nav />
         <main>

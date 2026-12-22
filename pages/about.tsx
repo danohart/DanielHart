@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import Layout from '../components/layout';
-import { Row, Col, Button, Card } from 'react-bootstrap';
+import { Row, Col, Card } from 'react-bootstrap';
 import SEO from '../components/seo';
 import YearsOfExperience from '../components/yearsOfExperience';
 import { getYearsOfExperience } from '../utils/yearsOfExperience';
@@ -63,24 +63,19 @@ const About: React.FC<AboutPageProps> = ({ yearsWorked, expertiseAreas }) => {
   return (
     <Layout>
       <SEO
-        title="About Daniel Hart - Fractional Tech Partner"
-        description="Fractional Tech Partner for eCommerce and growth-stage brands. I own frontend performance and analytics reliability so your team can trust the data and protect the funnel."
+        title="About Daniel Hart | Chicago Web Developer"
+        description="Independent Chicago developer with experience in React, eCommerce, WordPress and Craft CMS. See my background and how I work with designers and engineering teams."
       />
       <Row className="mb-5 align-items-center">
         <Col xs={12} md={8}>
           <h1>Hello, I&apos;m Daniel Hart</h1>
-          <h2>Fractional Tech Partner - {yearsWorked}+ Years in Production</h2>
-
+          <h2>Chicago-based developer with {yearsWorked}+ years of experience</h2>
           <p className="lead mb-4">
-            I work with eCommerce and growth-stage brands that have outgrown their
-            initial tech stack. My job is to own frontend performance and data
-            reliability - so your growth team can trust every dashboard number
-            and protect every ad dollar.
+            I run a one-person web development business. When you tell me what
+            you need, you’re talking to the person who will write the code.
+            I also work alongside agency designers and in-house engineering teams.
           </p>
-
-          <Button size="lg" className="mb-4">
-            <Link href="/work">View Case Studies</Link>
-          </Button>
+          <Link className="btn btn-primary mb-4" href="/work/">View case studies</Link>
         </Col>
 
         <Col xs={12} md={4}>
@@ -104,17 +99,14 @@ const About: React.FC<AboutPageProps> = ({ yearsWorked, expertiseAreas }) => {
         <Col>
           <h3 className="mb-4">Professional Background</h3>
           <p>
-            With <strong>{yearsWorked}+ years in production</strong>, I&apos;ve worked
-            with brands ranging from local subscription businesses to Fortune 500
-            companies including Grainger and Yum! Brands. I&apos;ve operated at
-            enterprise scale and I know the difference between infrastructure
-            that holds up under load and infrastructure that looks fine until it
-            doesn&apos;t.
+            I’ve worked on everything from subscription storefronts to enterprise
+            sites for Grainger and Yum! Brands. At Bump Boxes, I led front-end
+            development through the move from WordPress to a custom React storefront.
           </p>
           <p>
-            I don&apos;t sell hours. I own outcomes. Every engagement starts with
-            identifying the specific technical friction costing your business
-            the most - and ends with measurable proof that it&apos;s gone.
+            On established projects, I start with the conventions your team uses.
+            I can take a Figma design through implementation, testing and deployment,
+            then leave the next developer with familiar patterns to follow.
           </p>
         </Col>
       </Row>
@@ -142,14 +134,9 @@ const About: React.FC<AboutPageProps> = ({ yearsWorked, expertiseAreas }) => {
 
       <Row className="mb-5 text-center">
         <Col>
-          <h3>Ready to move the metrics that matter?</h3>
-          <p className="lead">
-            Tell me about the technical friction costing your team the most
-            right now.
-          </p>
-          <Button size="lg">
-            <Link href="/hire">Start the Conversation</Link>
-          </Button>
+          <h3>Have a project or a role in mind?</h3>
+          <Link className="btn btn-primary my-3" href="/hire/">Contact me</Link>
+          <p><a href="https://www.linkedin.com/in/danohart/">View my LinkedIn profile</a></p>
         </Col>
       </Row>
     </Layout>

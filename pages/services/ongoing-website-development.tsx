@@ -12,7 +12,7 @@ export default function OngoingDevelopment() {
         description="Hire a senior front-end developer for ongoing WordPress, Craft CMS, React and eCommerce work. Monthly retainers, agency support and individual projects."
       />
       <Row>
-        <Col lg={{ span: 10, offset: 1 }}>
+        <Col xs={12}>
           <h1>Ongoing Website Development</h1>
           <p className="lead">
             Your designer has a new layout in Figma. Your editors need a better

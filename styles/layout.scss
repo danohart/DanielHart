@@ -47,17 +47,11 @@ code {
   }
 }
 
-a,
-a:focus,
-a:visited {
+a:not(.btn) {
   color: $secondary-color;
-  @include ease-in-out;
+  text-underline-offset: .2em;
 
-  &:hover {
-    text-decoration: none;
-    color: $white;
-    background-color: $secondary-color;
-  }
+  &:hover { color: $white; }
 }
 
 strong {
@@ -94,133 +88,6 @@ h3 {
   text-transform: uppercase;
 }
 
-.btn {
-  border-radius: 50px;
-  text-transform: uppercase;
-  margin: 10px 0px 10px 5px;
-
-  &.btn-primary {
-    @include btn-colors($secondary-color-bold);
-  }
-
-  &.btn-secondary {
-    @include btn-colors($secondary-color);
-    color: $black;
-  }
-}
-
-.container {
-  min-height: 500px;
-}
-
-.navigation {
-  padding: 20px 0px;
-  text-align: center;
-
-  a {
-    padding: 2px 5px;
-    display: block;
-    text-decoration: none;
-    background-color: $primary-color-alt;
-    border-radius: 5px;
-    margin-bottom: 5px;
-  }
-}
-
-.main-header {
-  padding: 50px 100px;
-
-  &:after {
-    position: absolute;
-    top: 0;
-    left: -30%;
-    width: 800px;
-    height: 800px;
-    content: '';
-    background-color: $primary-color-alt;
-    transform: rotate(45deg);
-    z-index: -2;
-  }
-
-  .header-role {
-    font-size: 0.8em;
-    font-weight: 300;
-  }
-
-  @include mobile {
-    padding: 20px 0px;
-    &:after {
-      left: -200px;
-      width: 400px;
-      height: 400px;
-    }
-  }
-
-  h1 {
-    text-align: center;
-    line-height: 1em;
-    margin-bottom: 2.5rem;
-
-    a {
-      color: $white;
-      text-decoration: none;
-    }
-  }
-
-  h2 {
-    text-align: center;
-    margin-bottom: 0.5rem;
-  }
-
-  .subtext {
-    text-align: center;
-    width: 70%;
-    margin: 10px auto;
-    @include mobile {
-      width: 100%;
-    }
-  }
-}
-
-.morph {
-  @include morphing($bgColor: $secondary-color-bold, $offset: -20s);
-  width: 68%;
-}
-
-.morph2 {
-  @include morphing($bgColor: $secondary-color, $offset: -5s);
-  width: 40%;
-}
-
-.morph3 {
-  @include morphing($bgColor: $primary-color-alt, $offset: 5s);
-  width: 90%;
-}
-
-.validators {
-  div {
-    align-items: center;
-    margin-bottom: 20px;
-
-    img {
-      width: 50%;
-      height: auto;
-      display: block;
-      margin: 0px auto;
-
-      @include mobile {
-        width: 80%;
-      }
-    }
-  }
-
-  h2 {
-    text-align: center;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
 .icon-wrapper {
   width: 40px;
   height: 40px;
@@ -230,69 +97,6 @@ h3 {
   margin-right: 1rem;
 }
 
-
-.benefits {
-  position: relative;
-
-  &-card {
-    color: $black;
-    margin-bottom: 20px;
-    position: relative;
-    display: flex;
-    flex-direction: column;
-
-    img {
-      width: 100%;
-      height: auto;
-      border-top: 5px solid $secondary-color;
-    }
-
-    &:nth-child(2) {
-      img {
-        border-color: $primary-color-alt;
-      }
-    }
-
-    &:nth-child(3) {
-      img {
-        border-color: $secondary-color-bold;
-      }
-    }
-  }
-
-  &-icon {
-    width: 70px;
-    display: block;
-    position: absolute;
-    top: -40px;
-    left: 50%;
-    margin-left: -35px;
-    z-index: 2;
-
-    .icon-background {
-      background-color: $secondary-color;
-      padding: 20px;
-      border-radius: 50px;
-    }
-  }
-
-  &-description {
-    flex: 1 1 auto;
-    text-align: center;
-    padding: 20px;
-    background-color: $white;
-    padding-top: 35px;
-    z-index: 1;
-
-    p {
-      font-size: 0.8em;
-    }
-  }
-
-  svg {
-    width: 100% !important;
-  }
-}
 
 .main-footer {
   background-color: $primary-color-alt;
