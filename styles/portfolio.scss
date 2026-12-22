@@ -1,4 +1,4 @@
-@import 'variables';
+@import 'mixins';
 
 body {
   font-family: $site-font;
@@ -189,7 +189,7 @@ a.service-link, a.project-link {
   .process-number { color: $secondary-color; font-weight: 750; }
 }
 
-@media (max-width: 991.98px) {
+@include below-lg {
   .site-nav {
     gap: .85rem;
     margin-bottom: 1rem;
@@ -200,7 +200,7 @@ a.service-link, a.project-link {
   .client-strip { grid-template-columns: repeat(3, 1fr); gap: .7rem 1rem; }
 }
 
-@media (max-width: 575.98px) {
+@include below-sm {
   .container { padding-inline: 1.25rem; }
   .site-nav {
     gap: .55rem;
@@ -216,7 +216,7 @@ a.service-link, a.project-link {
 
 .service-card .card-body, .service-card .card-title { color: $white; }
 
-@media (max-width: 374px) {
+@include small-phone {
   .site-nav {
     gap: .4rem;
     .btn { padding-inline: .7rem; }

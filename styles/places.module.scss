@@ -6,7 +6,6 @@ $tag-text-color: $white; // Earthy Spanish red for tag text
 $border-color: $light-gray; // Light gray for borders
 $box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
-$breakpoint-mobile: 600px;
 
 // Mixins
 @mixin flex-center {
@@ -70,7 +69,7 @@ $breakpoint-mobile: 600px;
   flex-wrap: wrap;
   gap: 1rem;
   
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     flex-direction: column;
     align-items: stretch;
   }
@@ -82,7 +81,7 @@ $breakpoint-mobile: 600px;
   justify-content: center;
   flex: 1;
   
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     width: 100%;
     flex-direction: row;
   }
@@ -106,7 +105,7 @@ $breakpoint-mobile: 600px;
   display: flex;
   gap: 0.5rem;
   
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     justify-content: center;
     width: 100%;
   }
@@ -192,7 +191,7 @@ $breakpoint-mobile: 600px;
     margin-top: 0.5rem;
   }
   
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     width: 100%;
   }
 }
@@ -249,7 +248,7 @@ $breakpoint-mobile: 600px;
     }
   }
   
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     flex-direction: column;
 
     .imageContainer {
@@ -430,7 +429,7 @@ $breakpoint-mobile: 600px;
   border-radius: 5px;
   overflow: hidden;
   
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     height: 250px;
   }
 }
@@ -537,7 +536,7 @@ $breakpoint-mobile: 600px;
   height: 300px;
   overflow: hidden;
 
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     height: 200px;
   }
 }
@@ -559,7 +558,7 @@ $breakpoint-mobile: 600px;
 .cityInfo {
   padding: 1.5rem 2rem;
 
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     padding: 1rem 1.25rem;
   }
 }
@@ -569,7 +568,7 @@ $breakpoint-mobile: 600px;
   font-size: 1.75rem;
   color: $white;
 
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     font-size: 1.4rem;
   }
 }
@@ -580,7 +579,7 @@ $breakpoint-mobile: 600px;
   color: rgba($white, 0.85);
   line-height: 1.5;
 
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     font-size: 1rem;
   }
 }
@@ -597,7 +596,7 @@ $breakpoint-mobile: 600px;
   font-size: 0.9rem;
   color: rgba($white, 0.7);
 
-  @media (max-width: $breakpoint-mobile) {
+  @include places-mobile {
     font-size: 0.85rem;
   }
 }
