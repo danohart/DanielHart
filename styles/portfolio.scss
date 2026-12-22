@@ -196,7 +196,7 @@ a.service-link, a.project-link {
     .nav-links { order: 4; width: 100%; gap: 0; justify-content: space-between; }
   }
   .intro h1 { font-size: clamp(2rem, 10.5vw, 4.9rem); }
-  .snapshot { width: 70%; max-width: 21rem; padding: .7rem .7rem 0; margin: 4rem auto 1rem; }
+  .snapshot { width: 85%; max-width: 21rem; padding: .7rem .7rem 0; margin: 4rem auto 1rem; }
   .client-strip { grid-template-columns: repeat(3, 1fr); gap: .7rem 1rem; }
 }
 
