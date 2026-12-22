@@ -9,29 +9,57 @@ export default function Header() {
       <Row className="align-items-center">
         <Col lg={7}>
           <p className="kicker">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
               <path d="M20 9c0 6-8 13-8 13S4 15 4 9a8 8 0 1 1 16 0Z" />
               <circle cx="12" cy="9" r="2.7" />
             </svg>
-            Chicago, Illinois
+            Chicago Based Web Developer
           </p>
-          <h1>Hi, I’m Daniel.<br />I build <span>websites.</span></h1>
+          <h1>
+            Hi, I’m Daniel.
+            <br />I build <span>websites.</span>
+          </h1>
           <p className="intro-copy">
-            I’m an independent web developer with {getYearsOfExperience()}+ years of experience.
-            I help businesses and agencies launch new sites and improve the ones they already have.
+            I’m an independent web developer with {getYearsOfExperience()}+
+            years of experience. I help businesses and agencies launch new sites
+            and improve the ones they already have.
           </p>
           <div className="d-flex flex-wrap align-items-center gap-2 gap-sm-3">
-            <Link className="btn btn-primary" href="/hire/">Start a project</Link>
-            <Link className="btn btn-secondary inverse" href="/work/">See my work</Link>
+            <Link className="btn btn-primary" href="/hire/">
+              Start a project
+            </Link>
+            <Link className="btn btn-secondary inverse" href="/work/">
+              See my work
+            </Link>
           </div>
         </Col>
         <Col lg={5}>
           <figure className="snapshot">
-            <Image priority src="/about.jpg" width={600} height={800} sizes="(max-width: 991px) 320px, 420px"
-              alt="Daniel Hart at the Belmont L station in Chicago" />
-            <figcaption>Chicago &apos;L&apos; Blue Line
+            <Image
+              priority
+              src="/about.jpg"
+              width={600}
+              height={800}
+              sizes="(max-width: 991px) 320px, 420px"
+              alt="Daniel Hart at the Belmont L station in Chicago"
+            />
+            <figcaption>
+              Chicago &apos;L&apos; Blue Line
               <svg viewBox="0 0 100 24" aria-hidden="true">
-                {[0, 25, 50, 75].map(x => <path key={x} transform={`translate(${x})`} fill="currentColor" d="M12 0l3 8 8-2-6 6 6 6-8-2-3 8-3-8-8 2 6-6-6-6 8 2Z" />)}
+                {[0, 25, 50, 75].map((x) => (
+                  <path
+                    key={x}
+                    transform={`translate(${x})`}
+                    fill="currentColor"
+                    d="M12 0l3 8 8-2-6 6 6 6-8-2-3 8-3-8-8 2 6-6-6-6 8 2Z"
+                  />
+                ))}
               </svg>
             </figcaption>
           </figure>
