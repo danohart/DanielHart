@@ -48,18 +48,18 @@ export const contracts = [
     ],
     tags: ['NPR Grove CMS', 'CSS', 'JavaScript', 'Figma'],
   },
-  {
-    slug: 'agog',
-    title: 'Agog',
-    url: 'https://agog.org/',
-    service: 'WordPress maintenance and analytics',
-    summary: 'I provide ongoing WordPress maintenance for Agog, from security updates to answering a practical question for the team about whether analytics tracking was already in place.',
-    sections: [
-      ['Maintaining an existing installation', 'I reviewed the versions of WordPress and its plugins to identify maintenance needs, handled security updates and checked the PHP version after an update.'],
-      ['Checking the analytics setup', 'The team wanted to know whether Google Analytics was already in place. I inspected the existing site code for the tracking implementation.'],
-    ],
-    tags: ['WordPress', 'PHP', 'Google Analytics'],
-  },
+  // {
+  //   slug: 'agog',
+  //   title: 'Agog',
+  //   url: 'https://agog.org/',
+  //   service: 'WordPress maintenance and analytics',
+  //   summary: 'I provide ongoing WordPress maintenance for Agog, from security updates to answering a practical question for the team about whether analytics tracking was already in place.',
+  //   sections: [
+  //     ['Maintaining an existing installation', 'I reviewed the versions of WordPress and its plugins to identify maintenance needs, handled security updates and checked the PHP version after an update.'],
+  //     ['Checking the analytics setup', 'The team wanted to know whether Google Analytics was already in place. I inspected the existing site code for the tracking implementation.'],
+  //   ],
+  //   tags: ['WordPress', 'PHP', 'Google Analytics'],
+  // },
 ];
 
 export const contractCards = contracts.map(({ slug, title, service, summary, tags }) => ({

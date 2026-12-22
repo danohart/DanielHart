@@ -87,7 +87,7 @@ function ContractProject({ project }: ContractProps) {
         description={summary}
         image={`https://danielhart.co${image}`}
       />
-      <Link href="/work/">← All work</Link>
+      <Link className="btn btn-secondary inverse" href="/work/">All work</Link>
       <h1 className="mt-3">{title}</h1>
       <p className="lead">{summary}</p>
       <Work pages={[{
@@ -107,7 +107,7 @@ function ContractProject({ project }: ContractProps) {
         <Link className="btn btn-primary btn-lg" href="/services/ongoing-website-development/">
           Explore ongoing support
         </Link>
-        <p><Link href="/hire/">Tell me about your project</Link></p>
+        <p className="mt-3"><Link className="btn btn-secondary inverse" href="/hire/">Tell me about your project</Link></p>
       </div>
     </Layout>
   );

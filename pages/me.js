@@ -33,7 +33,7 @@ const About = () => (
         <Row>
           <Col className="photo-credit">
             Photograph by{' '}
-            <a href="https://letteringworks.com/">
+            <a href="https://letteringworks.com/" target="_blank" rel="noopener noreferrer">
               Chelsie Tamms - Lettering Works
             </a>
           </Col>
@@ -52,12 +52,12 @@ const About = () => (
           <Col xs={{ span: 6, offset: 3 }} className="mt-4 mb-4">
             <Row>
               <Col xs={6}>
-                <a href="https://www.instagram.com/danohart/" target="_blank">
+                <a href="https://www.instagram.com/danohart/" target="_blank" rel="noopener noreferrer">
                   <FontAwesomeIcon icon={faInstagram} size="sm" />
                 </a>
               </Col>
               <Col xs={6}>
-                <a href="https://www.linkedin.com/in/danohart/" target="_blank">
+                <a href="https://www.linkedin.com/in/danohart/" target="_blank" rel="noopener noreferrer">
                   <FontAwesomeIcon icon={faLinkedin} />
                 </a>
               </Col>

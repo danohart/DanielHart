@@ -2,7 +2,6 @@ import React from 'react';
 import Layout from '../components/layout';
 import SEO from '../components/seo';
 import { Row, Col, Card, Button } from 'react-bootstrap';
-import Link from 'next/link';
 import Image from 'next/image';
 import { getYearsOfExperience } from '../utils/yearsOfExperience';
 
@@ -40,10 +39,6 @@ const faqs = [
     q: 'What do I need to prepare?',
     a: "Just a link to your site. That's it. No slides, no briefs, no prep work.",
   },
-  {
-    q: 'What if I need more than 30 minutes?',
-    a: 'The 60-minute deep dive is available if you have a larger codebase or multiple flows you want to cover. Select it during booking.',
-  },
 ];
 
 const logos = [
@@ -70,14 +65,14 @@ export default function Audit() {
           className="text-center"
         >
           <h1 className="mb-3">
-            Find out what&apos;s actually slowing your site down in 30 minutes.
+            A 30-minute website audit
           </h1>
           <p className="lead mb-4">
-            For founders and small business owners whose site feels slow, dated,
-            or just&nbsp;off but who aren&apos;t sure where to start.
+            Bring your URL. We’ll look at your site together and I’ll send you a
+            prioritized list of improvements the same day.
           </p>
           <Button size="lg" variant="secondary" href="#booking">
-            Book a 30-min Audit - $198
+            Book a session · $198
           </Button>
         </Col>
       </Row>
@@ -126,71 +121,25 @@ export default function Audit() {
         ))}
       </Row>
 
-      <Row className="mb-5">
-        <Col xs={12} md={{ span: 8, offset: 2 }}>
-          <Card className="service-card">
-            <Card.Body>
-              <h2 className="mb-3">
-                One option. One price. No surprise invoice.
-              </h2>
-              <Row>
-                <Col xs={12} md={6} className="mb-4">
-                  <p className="process-number mb-1">30-min</p>
-                  <h3>Website Audit Call</h3>
-                  <p>
-                    Live screen-share review of your site&apos;s speed, mobile
-                    experience, security basics, and conversion friction - plus
-                    a written priority list sent after the call.
-                  </p>
-                  <p>
-                    <strong>$198 flat rate, paid at booking.</strong>
-                  </p>
-                  <Button size="lg" variant="secondary" href="#booking">
-                    Book the 30-min Audit
-                  </Button>
-                </Col>
-                <Col xs={12} md={6}>
-                  <div className="service-meta p-3 rounded">
-                    <p className="process-number mb-1">60-min</p>
-                    <h3>Deep Dive Audit</h3>
-                    <p>
-                      Same live audit format but twice the time - right for
-                      larger codebases, multi-flow sites, or founders who want
-                      to dig into the technical detail.
-                    </p>
-                    <p>
-                      <strong>$497 flat rate, paid at booking.</strong>
-                    </p>
-                    <Button size="lg" variant="secondary" href="#booking">
-                      Book the 60-Min Deep Dive
-                    </Button>
-                  </div>
-                </Col>
-              </Row>
-            </Card.Body>
-          </Card>
-        </Col>
-      </Row>
-
       <Row className="mb-5" id="booking">
         <Col xs={12}>
-          <h2 className="mb-3">Pick a time</h2>
+          <h2 className="mb-3">Book your 30-minute website audit</h2>
           <p className="mb-4">
-            Choose your slot below. Stripe payment is collected during booking -
-            nothing else needed from you until the call.
+            The $198 flat fee includes a live screen share and a written priority list.
           </p>
         </Col>
         <Col xs={12}>
           <div style={{ minHeight: '700px' }}>
             <iframe
-              src="https://calendly.com/danielhartweb/"
+              src="https://calendly.com/danielhartweb/30-minute-meeting"
               width="100%"
               height="700"
-              frameBorder="0"
+              loading="lazy"
               title="Book a Website Audit with Daniel Hart"
               style={{ border: 'none', borderRadius: '8px' }}
             />
           </div>
+          <a href="https://calendly.com/danielhartweb/30-minute-meeting" target="_blank" rel="noopener noreferrer">Open the calendar on Calendly</a>
         </Col>
       </Row>
 
@@ -218,7 +167,7 @@ export default function Audit() {
             Ready to see what&apos;s holding your site back?
           </h2>
           <Button size="lg" variant="secondary" href="#booking">
-            Book a 30-min Audit - $198
+            Book a session · $198
           </Button>
         </Col>
       </Row>

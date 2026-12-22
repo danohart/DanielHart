@@ -1,0 +1,233 @@
+@import 'mixins';
+
+body {
+  font-family: $site-font;
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  border-top: 5px solid;
+  border-image: linear-gradient(to right, $secondary-color 40%, $secondary-color-bold 40% 70%, $primary-color-alt 70%) 1;
+}
+
+main { overflow-wrap: anywhere; }
+main > .row > .col { min-width: 0; }
+h1, h2, h3 { text-transform: none; letter-spacing: -.035em; line-height: 1.1; }
+h1 { font-size: clamp(2.2rem, 5vw, 4rem); }
+h2 { font-size: clamp(1.9rem, 3.4vw, 3.2rem); font-weight: 700; }
+h3 { font-size: clamp(1.35rem, 2vw, 1.8rem); }
+a:focus-visible, button:focus-visible, .btn:focus-visible {
+  outline: 3px solid $white;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 7px $primary-color;
+}
+
+.btn {
+  font-weight: 750;
+  font-size: 1.05rem;
+  padding: .85rem 1.45rem;
+  border-radius: 3rem;
+  transition: none;
+  a:not(.btn), a:not(.btn):hover { color: inherit; text-decoration: none; }
+}
+
+@mixin button-theme($bg, $ink) {
+  &, &:visited, &:hover, &:focus-visible, &:active, &:first-child:active {
+    color: $ink;
+    background: $bg;
+    border-color: $bg;
+  }
+  &:hover { background: darken($bg, 5%); }
+  &.inverse {
+    color: $bg;
+    background: transparent;
+    &:hover { color: $ink; background: $bg; }
+  }
+}
+
+.btn-primary { @include button-theme($secondary-color-bold, $white); }
+.btn-secondary { @include button-theme($secondary-color, $primary-color); }
+
+.site-nav {
+  padding: 1.5rem 0;
+  gap: .55rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  flex-wrap: wrap;
+
+  @include tablet { gap: .85rem; }
+  @include desktop { gap: 2.5rem; margin-bottom: 2rem; }
+  @include mobile { font-size: .9rem; }
+
+  a { text-decoration: none; font-weight: 650; }
+  a.wordmark, .nav-links a { color: $white; }
+  a.wordmark {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    font-size: 1.65rem;
+    font-weight: 850;
+    letter-spacing: -.05em;
+    margin-right: auto;
+    svg { color: $secondary-color; width: 2.4rem; }
+
+    @include mobile {
+      font-size: clamp(1.05rem, 5vw, 1.22rem);
+      gap: .25rem;
+      svg { width: 1.5rem; }
+    }
+  }
+  .nav-links {
+    align-items: center;
+    order: 4;
+    width: 100%;
+    justify-content: space-between;
+
+    @include mobile { font-size: clamp(.8rem, 4vw, .9rem); }
+    @include desktop { order: initial; width: auto; gap: 2.25rem; }
+
+    a {
+      position: relative;
+      padding: .65rem 0;
+      &::after {
+        content: '';
+        position: absolute;
+        inset: auto 0 0;
+        height: 2px;
+        background: $secondary-color;
+        visibility: hidden;
+      }
+      &:hover::after, &[aria-current]::after { visibility: visible; }
+    }
+  }
+  .btn {
+    padding: .7rem 1.25rem;
+    @include mobile { font-size: .88rem; padding: .65rem .7rem; }
+  }
+  .nav-toggle { background: none; border: none; color: $white; padding: .75rem .2rem; }
+}
+
+.kicker, .client-strip h2 {
+  text-transform: uppercase;
+  font-weight: 750;
+  font-size: .84rem;
+  letter-spacing: .14em;
+  line-height: 1.6;
+}
+
+.kicker {
+  display: flex;
+  align-items: center;
+  color: $secondary-color;
+  gap: .45rem;
+  svg { width: 1.2rem; }
+}
+
+.container {
+  @include mobile { padding-inline: 1.25rem; }
+}
+
+.intro {
+  padding: clamp(1rem, 3vw, 3rem) 0 $room;
+  h1 {
+    font-size: clamp(2rem, 10.5vw, 4.9rem);
+    @include desktop { font-size: clamp(3rem, 5.5vw, 5rem); }
+    letter-spacing: -.065em;
+    font-weight: 830;
+    line-height: 1.03;
+    span { color: $secondary-color; }
+  }
+  @include mobile {
+    .btn {
+      font-size: clamp(.92rem, 4.1vw, 1rem);
+      padding-inline: clamp(.75rem, 4vw, 1.15rem);
+    }
+  }
+  .intro-copy {
+    margin: 2.1rem 0 1.7rem;
+    @include mobile { margin-top: 1.5rem; }
+    max-width: 39ch;
+    line-height: 1.6;
+    font-size: clamp(1.07rem, 1.55vw, 1.35rem);
+  }
+}
+
+.pathways {
+  margin-top: 3rem;
+  @include desktop { margin: 0 0 0 8%; }
+
+  h2 { margin: 0; padding-bottom: 1rem; border-bottom: $rule; }
+  a {
+    display: flex;
+    align-items: center;
+    gap: clamp(1rem, 1.5vw, 1.4rem);
+    padding: 1.25rem 0;
+    border-bottom: $rule;
+    color: $white;
+    text-decoration: none;
+    font-size: clamp(1rem, 1.2vw, 1.1rem);
+
+    &:hover strong, &:focus-visible strong { color: $secondary-color; }
+  }
+  svg { width: 2.1rem; flex-shrink: 0; color: $secondary-color; }
+  strong {
+    display: block;
+    margin-bottom: .25rem;
+    font-size: clamp(1.2rem, 1.7vw, 1.55rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.025em;
+  }
+}
+
+.client-strip {
+  border-block: $rule;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  padding: 1rem 0;
+  gap: .7rem 1rem;
+  @include desktop { grid-template-columns: repeat(6, 1fr); gap: 2rem; }
+  h2 {
+    margin: 0;
+    font-size: .76rem;
+    @include mobile { font-size: .6rem; }
+  }
+  img { width: 100%; max-width: 10rem; max-height: 6rem; object-fit: contain; }
+}
+
+.home-block {
+  padding: $room 0;
+  border-bottom: $rule;
+  h2 { margin-bottom: 1.8rem; }
+}
+
+a.service-link, a.project-link {
+  color: $white;
+  text-decoration: none;
+  &:hover h3, &:hover h2 { text-decoration: underline; text-underline-offset: .16em; }
+}
+
+.service-link {
+  background: $primary-color-alt;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: clamp(1.35rem, 2.4vw, 2rem);
+  p { margin-block: .5rem 1.7rem; }
+  strong { color: $secondary-color; margin-top: auto; font-weight: 700; }
+}
+
+.project-link {
+  display: block;
+  img { width: 100%; border-radius: .7rem; }
+  h3 { margin-top: 1.2rem; }
+  p { font-size: 1rem; }
+}
+
+.service-card {
+  background: $primary-color-alt;
+  color: $white;
+  border: none;
+  .card-body, .card-title { color: $white; }
+  .card-body { padding: 1.65rem; }
+  .process-number { color: $secondary-color; font-weight: 750; }
+}

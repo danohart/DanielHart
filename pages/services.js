@@ -1,6 +1,6 @@
 import React from 'react';
 import Layout from '../components/layout';
-import { Row, Col, Card, Button } from 'react-bootstrap';
+import { Row, Col, Card } from 'react-bootstrap';
 import Link from 'next/link';
 import SEO from '../components/seo';
 
@@ -65,14 +65,29 @@ export default function Services() {
 
       <Row className="mb-5">
         <Col>
-          <h1>How I Work</h1>
+          <h1>Website development and support</h1>
           <p className="lead">
-            I work with agencies and in-house teams that need a senior developer
-            for recurring updates, a single project or a few hours of help.
+            I build custom sites for businesses and work alongside agency teams.
+            Start with a project, bring me in for a few hours, or keep me on
+            retainer for regular updates.
           </p>
-          <Link href="/services/ongoing-website-development/">
-            Explore ongoing development and monthly retainers
-          </Link>
+          <Row className="g-4 my-3">
+            <Col md={6}>
+              <Link className="service-link" href="/hire/">
+                <h2>Build a website</h2>
+                <p>Launch a business site, an online store or a custom React app. I work from your designs and handle development through launch.</p>
+                <strong>Tell me about your project</strong>
+              </Link>
+            </Col>
+            <Col md={6}>
+              <Link className="service-link" href="/services/ongoing-website-development/">
+                <h2>Improve an existing site</h2>
+                <p>Add components, fix layout issues or simplify publishing in WordPress and Craft CMS with a developer who knows your site.</p>
+                <strong>Explore ongoing support</strong>
+              </Link>
+            </Col>
+          </Row>
+          <p>Unsure what to fix first? <Link href="/audit/">Book a 30-minute website audit</Link>.</p>
         </Col>
       </Row>
 
@@ -107,11 +122,7 @@ export default function Services() {
                       </p>
                       <p>{pillar.proofPoint}</p>
 
-                      <Button variant="primary" className="w-100 mt-3">
-                        <Link href="/hire">
-                          <span className="text-white">Let&apos;s Scope It</span>
-                        </Link>
-                      </Button>
+                      <Link className="btn btn-primary mt-3" href="/hire/">Discuss your project</Link>
                     </div>
                   </Col>
                 </Row>
@@ -137,11 +148,7 @@ export default function Services() {
           <p className="mb-4">
             Send me your site and the first thing you want to tackle.
           </p>
-          <Button size="lg" variant="primary">
-            <Link href="/hire">
-              <span>Start the Conversation</span>
-            </Link>
-          </Button>
+          <Link className="btn btn-primary" href="/hire/">Start a conversation</Link>
         </Col>
       </Row>
     </Layout>

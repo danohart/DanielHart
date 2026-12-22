@@ -95,7 +95,7 @@ export default function PlacesIndex() {
                           {counts.sightseeingCount} Sightseeing
                         </span>
                       </div>
-                      <span className={styles.viewGuideLink}>View Guide →</span>
+                      <span className={styles.viewGuideLink}>View Guide</span>
                     </div>
                   </article>
                 </Link>

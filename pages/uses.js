@@ -26,7 +26,7 @@ export default function Uses() {
                 {content.items.map((item) => (
                   <ul key={item.name}>
                     <li>
-                      <a href={item.link} target="_blank" rel="noreferrer">
+                      <a href={item.link} target="_blank" rel="noopener noreferrer">
                         {item.name}
                       </a>{' '}
                       - {item.description}
@@ -37,7 +37,7 @@ export default function Uses() {
                             <a
                               href={item.subItem.link}
                               target="_blank"
-                              rel="noreferrer"
+                              rel="noopener noreferrer"
                             >
                               &nbsp;{item.subItem.description}
                             </a>

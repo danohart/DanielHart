@@ -33,7 +33,7 @@ const Work: React.FC<WorkProps> = ({ pages }) => {
                   sizes="(max-width: 767px) 100vw, 50vw"
                 />
                 {(page.caseStudy || page.url) && (
-                  <Row className="card-button">
+                  <Row className="card-button mt-3 mt-md-4">
                     <Col className='d-flex justify-content-center'>
                       {page.caseStudy ? (
                         <Link className="btn btn-primary btn-lg" href={page.caseStudy}
