@@ -139,7 +139,7 @@ export default function Audit() {
               style={{ border: 'none', borderRadius: '8px' }}
             />
           </div>
-          <a href="https://calendly.com/danielhartweb/30-minute-meeting">Open the calendar on Calendly</a>
+          <a href="https://calendly.com/danielhartweb/30-minute-meeting" target="_blank" rel="noopener noreferrer">Open the calendar on Calendly</a>
         </Col>
       </Row>
 

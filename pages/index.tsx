@@ -70,7 +70,7 @@ const Home = () => {
         <p>Tell me about the site you want to launch or the first thing you’d change on your current one.</p>
         <Link className="btn btn-primary" href="/hire/">Start a conversation</Link>
         <p className="mt-4">Hiring for your team? <Link href="/about/">Explore my experience</Link> or{' '}
-          <a href="https://www.linkedin.com/in/danohart/">connect on LinkedIn</a>.</p>
+          <a href="https://www.linkedin.com/in/danohart/" target="_blank" rel="noopener noreferrer">connect on LinkedIn</a>.</p>
       </section>
     </Layout>
   );

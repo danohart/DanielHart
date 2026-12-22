@@ -136,7 +136,7 @@ const About: React.FC<AboutPageProps> = ({ yearsWorked, expertiseAreas }) => {
         <Col>
           <h3>Have a project or a role in mind?</h3>
           <Link className="btn btn-primary my-3" href="/hire/">Contact me</Link>
-          <p><a href="https://www.linkedin.com/in/danohart/">View my LinkedIn profile</a></p>
+          <p><a href="https://www.linkedin.com/in/danohart/" target="_blank" rel="noopener noreferrer">View my LinkedIn profile</a></p>
         </Col>
       </Row>
     </Layout>
