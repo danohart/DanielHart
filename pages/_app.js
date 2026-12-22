@@ -1,5 +1,4 @@
 import '@fontsource-variable/dm-sans';
-import '@fontsource/caveat';
 import '../styles/globals.css';
 import '../styles/bootstrap-custom.scss';
 import '../styles/layout.scss';

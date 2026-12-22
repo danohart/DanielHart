@@ -128,7 +128,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
   padding: clamp(1rem, 3vw, 3rem) 0 $room;
   h1 {
     font-size: clamp(2rem, 10.5vw, 4.9rem);
-    @include desktop { font-size: clamp(3rem, 6.15vw, 5.8rem); }
+    @include desktop { font-size: clamp(3rem, 5.5vw, 5rem); }
     letter-spacing: -.065em;
     font-weight: 830;
     line-height: 1.03;
@@ -143,37 +143,37 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
   .intro-copy {
     margin: 2.1rem 0 1.7rem;
     @include mobile { margin-top: 1.5rem; }
-    max-width: 43ch;
+    max-width: 39ch;
     line-height: 1.6;
     font-size: clamp(1.07rem, 1.55vw, 1.35rem);
   }
 }
 
-.snapshot {
-  position: relative;
-  margin: 4rem auto 1rem;
-  width: 85%;
-  max-width: 21rem;
-  background: $white;
-  padding: .7rem .7rem 0;
-  color: $primary-color;
-  transform: rotate(4deg);
-  box-shadow: 0 1.2rem 2rem rgba($black,.18);
-  @include desktop {
-    margin: 0 auto;
-    width: 80%;
-    max-width: 26rem;
-    padding: 3% 3% 0;
-  }
-  img { width: 100%; aspect-ratio: 1.07; object-fit: cover; object-position: top; display: block; }
-  figcaption {
+.pathways {
+  margin-top: 3rem;
+  @include desktop { margin: 0 0 0 8%; }
+
+  h2 { margin: 0; padding-bottom: 1rem; border-bottom: $rule; }
+  a {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    font: 400 clamp(1.1rem, 1.8vw, 1.65rem) $note-font;
-    padding: .55em 0;
-    @include mobile { font-size: min(4.3vw, 1.6rem); }
-    svg { width: 22%; color: $secondary-color-bold; }
+    gap: clamp(1rem, 1.5vw, 1.4rem);
+    padding: 1.25rem 0;
+    border-bottom: $rule;
+    color: $white;
+    text-decoration: none;
+    font-size: clamp(1rem, 1.2vw, 1.1rem);
+
+    &:hover strong, &:focus-visible strong { color: $secondary-color; }
+  }
+  svg { width: 2.1rem; flex-shrink: 0; color: $secondary-color; }
+  strong {
+    display: block;
+    margin-bottom: .25rem;
+    font-size: clamp(1.2rem, 1.7vw, 1.55rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.025em;
   }
 }
 
