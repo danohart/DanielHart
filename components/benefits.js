@@ -18,12 +18,12 @@ export default function Benefits() {
             <Link className="service-link" href={href}>
               <h3>{title}</h3>
               <p>{description}</p>
-              <strong>{action} <span aria-hidden="true">→</span></strong>
+              <strong>{action}</strong>
             </Link>
           </Col>
         ))}
       </Row>
-      <p className="mt-4"><Link className="text-action" href="/services/">All services <span aria-hidden="true">→</span></Link></p>
+      <p className="mt-4"><Link className="btn btn-secondary inverse" href="/services/">All services</Link></p>
     </section>
   );
 }

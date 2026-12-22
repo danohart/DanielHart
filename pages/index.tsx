@@ -1,4 +1,3 @@
-import Arrow from '../components/arrow';
 import { contractCards } from '../content/contracts';
 import React from 'react';
 import Link from 'next/link';
@@ -57,19 +56,19 @@ const Home = () => {
               <Link className="project-link" href={project.caseStudy}>
                 <Image width={600} height={400} src={project.image} alt=""
                   sizes="(max-width: 767px) 100vw, 50vw" />
-                <h3>{project.title} <Arrow /></h3>
+                <h3>{project.title}</h3>
                 <p>{project.tags.join(' · ')}</p>
               </Link>
             </Col>
           ))}
         </Row>
-        <Link className="text-action" href="/work/">View all work <span aria-hidden="true">→</span></Link>
+        <Link className="btn btn-secondary inverse" href="/work/">View all work</Link>
       </section>
       <section className="home-block">
         <p className="kicker">Work with me</p>
         <h2>What’s on your list?</h2>
         <p>Tell me about the site you want to launch or the first thing you’d change on your current one.</p>
-        <Link className="btn btn-primary" href="/hire/">Start a conversation <Arrow /></Link>
+        <Link className="btn btn-primary" href="/hire/">Start a conversation</Link>
         <p className="mt-4">Hiring for your team? <Link href="/about/">Explore my experience</Link> or{' '}
           <a href="https://www.linkedin.com/in/danohart/">connect on LinkedIn</a>.</p>
       </section>

@@ -1,4 +1,3 @@
-import Arrow from './arrow';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Row, Col } from 'react-bootstrap';
@@ -16,18 +15,14 @@ export default function Header() {
             </svg>
             Chicago, Illinois
           </p>
-          <h1>Hi, I’m Daniel.<br />I build <span>websites.
-            <svg viewBox="0 0 360 22" preserveAspectRatio="none" aria-hidden="true">
-              <path fill="currentColor" d="M2 17Q146 -8 339 7Q364 10 353 14Q165 6 9 22Z" />
-            </svg>
-          </span></h1>
+          <h1>Hi, I’m Daniel.<br />I build <span>websites.</span></h1>
           <p className="intro-copy">
             I’m an independent web developer with {getYearsOfExperience()}+ years of experience.
             I help businesses and agencies launch new sites and improve the ones they already have.
           </p>
-          <div className="d-flex flex-wrap align-items-center gap-4">
-            <Link className="btn btn-primary" href="/hire/">Start a project <Arrow /></Link>
-            <Link className="text-action" href="/work/">See my work <span aria-hidden="true">→</span></Link>
+          <div className="d-flex flex-wrap align-items-center gap-2 gap-sm-3">
+            <Link className="btn btn-primary" href="/hire/">Start a project</Link>
+            <Link className="btn btn-secondary inverse" href="/work/">See my work</Link>
           </div>
         </Col>
         <Col lg={5}>

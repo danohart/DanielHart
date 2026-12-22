@@ -76,14 +76,14 @@ export default function Services() {
               <Link className="service-link" href="/hire/">
                 <h2>Build a website</h2>
                 <p>Launch a business site, an online store or a custom React app. I work from your designs and handle development through launch.</p>
-                <strong>Tell me about your project →</strong>
+                <strong>Tell me about your project</strong>
               </Link>
             </Col>
             <Col md={6}>
               <Link className="service-link" href="/services/ongoing-website-development/">
                 <h2>Improve an existing site</h2>
                 <p>Add components, fix layout issues or simplify publishing in WordPress and Craft CMS with a developer who knows your site.</p>
-                <strong>Explore ongoing support →</strong>
+                <strong>Explore ongoing support</strong>
               </Link>
             </Col>
           </Row>

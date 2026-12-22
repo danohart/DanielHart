@@ -1,4 +1,3 @@
-import Arrow from './arrow';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useState } from 'react';
@@ -16,10 +15,9 @@ export default function Nav() {
   return (
     <nav aria-label="Main" className="site-nav d-flex align-items-center">
       <Link href="/" className="wordmark">
-        <svg viewBox="0 0 40 40" aria-hidden="true">
-          {[0, 30, 60, 90, 120, 150].map(angle => (
-            <path key={angle} transform={`rotate(${angle} 20 20)`} d="M20 0V40" stroke="currentColor" strokeWidth="5" />
-          ))}
+        <svg viewBox="0 0 42 32" aria-hidden="true" fill="none"
+          stroke="currentColor" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 7 3 16l9 9M30 7l9 9-9 9M25 3l-8 26" />
         </svg>
         Daniel Hart
       </Link>
@@ -33,7 +31,7 @@ export default function Nav() {
             aria-current={pathname === url.slice(0, -1) ? 'page' : undefined}>{label}</Link>
         ))}
       </div>
-      <Link className="btn btn-primary" href="/hire/">Let’s talk <Arrow /></Link>
+      <Link className="btn btn-primary" href="/hire/">Let’s talk</Link>
     </nav>
   );
 }

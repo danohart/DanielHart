@@ -22,7 +22,6 @@ $breakpoint-mobile: 600px;
   border: none;
   cursor: pointer;
   opacity: 0.7;
-  transition: all 0.2s;
   color: $white;
   
   &:hover {
@@ -122,7 +121,6 @@ $breakpoint-mobile: 600px;
   display: flex;
   justify-content: center;
   align-items: center;
-  transition: all 0.2s;
   
   &:hover {
     background-color: $light-gray;
@@ -163,10 +161,8 @@ $breakpoint-mobile: 600px;
   overflow: hidden;
   box-shadow: $box-shadow;
   cursor: pointer;
-  transition: transform 0.2s ease, border-color 0.2s ease;
   
   &:hover {
-    transform: translateY(-5px);
   }
 }
 
@@ -285,7 +281,6 @@ $breakpoint-mobile: 600px;
   .copyIcon {
     opacity: 0.7;
     margin-left: 0.5rem;
-    transition: opacity 0.1s;
   }
   
   &:hover {
@@ -525,20 +520,13 @@ $breakpoint-mobile: 600px;
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
   background-color: $primary-color;
 
   &:hover {
-    transform: translateY(-8px);
     box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
-
-    .cityHeroImage {
-      transform: scale(1.05);
-    }
 
     .viewGuideLink {
       opacity: 1;
-      transform: translateX(4px);
     }
   }
 }
@@ -556,7 +544,6 @@ $breakpoint-mobile: 600px;
 
 .cityHeroImage {
   object-fit: cover;
-  transition: transform 0.4s ease;
 }
 
 .cityHeroOverlay {
@@ -625,5 +612,4 @@ $breakpoint-mobile: 600px;
   font-weight: 600;
   color: $secondary-color;
   opacity: 0.8;
-  transition: opacity 0.2s ease, transform 0.2s ease;
 }
