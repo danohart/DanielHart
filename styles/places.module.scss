@@ -69,7 +69,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
   flex-wrap: wrap;
   gap: 1rem;
   
-  @include places-mobile {
+  @include mobile {
     flex-direction: column;
     align-items: stretch;
   }
@@ -81,7 +81,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
   justify-content: center;
   flex: 1;
   
-  @include places-mobile {
+  @include mobile {
     width: 100%;
     flex-direction: row;
   }
@@ -105,7 +105,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
   display: flex;
   gap: 0.5rem;
   
-  @include places-mobile {
+  @include mobile {
     justify-content: center;
     width: 100%;
   }
@@ -191,7 +191,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
     margin-top: 0.5rem;
   }
   
-  @include places-mobile {
+  @include mobile {
     width: 100%;
   }
 }
@@ -248,7 +248,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
     }
   }
   
-  @include places-mobile {
+  @include mobile {
     flex-direction: column;
 
     .imageContainer {
@@ -429,7 +429,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
   border-radius: 5px;
   overflow: hidden;
   
-  @include places-mobile {
+  @include mobile {
     height: 250px;
   }
 }
@@ -536,7 +536,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
   height: 300px;
   overflow: hidden;
 
-  @include places-mobile {
+  @include mobile {
     height: 200px;
   }
 }
@@ -558,7 +558,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
 .cityInfo {
   padding: 1.5rem 2rem;
 
-  @include places-mobile {
+  @include mobile {
     padding: 1rem 1.25rem;
   }
 }
@@ -568,7 +568,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
   font-size: 1.75rem;
   color: $white;
 
-  @include places-mobile {
+  @include mobile {
     font-size: 1.4rem;
   }
 }
@@ -579,7 +579,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
   color: rgba($white, 0.85);
   line-height: 1.5;
 
-  @include places-mobile {
+  @include mobile {
     font-size: 1rem;
   }
 }
@@ -596,7 +596,7 @@ $gradient-bg: linear-gradient(135deg, #FFC3A0 0%, #FFAFBD 100%);
   font-size: 0.9rem;
   color: rgba($white, 0.7);
 
-  @include places-mobile {
+  @include mobile {
     font-size: 0.85rem;
   }
 }

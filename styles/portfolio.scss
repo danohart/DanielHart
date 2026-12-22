@@ -47,10 +47,14 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 
 .site-nav {
   padding: 1.5rem 0;
-  gap: 2.5rem;
-  margin-bottom: 2rem;
+  gap: .55rem;
+  margin-bottom: 1rem;
   font-size: 1rem;
   flex-wrap: wrap;
+
+  @include tablet { gap: .85rem; }
+  @include desktop { gap: 2.5rem; margin-bottom: 2rem; }
+  @include mobile { font-size: .9rem; }
 
   a { text-decoration: none; font-weight: 650; }
   a.wordmark, .nav-links a { color: $white; }
@@ -63,10 +67,22 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
     letter-spacing: -.05em;
     margin-right: auto;
     svg { color: $secondary-color; width: 2.4rem; }
+
+    @include mobile {
+      font-size: clamp(1.05rem, 5vw, 1.22rem);
+      gap: .25rem;
+      svg { width: 1.5rem; }
+    }
   }
   .nav-links {
     align-items: center;
-    gap: 2.25rem;
+    order: 4;
+    width: 100%;
+    justify-content: space-between;
+
+    @include mobile { font-size: clamp(.8rem, 4vw, .9rem); }
+    @include desktop { order: initial; width: auto; gap: 2.25rem; }
+
     a {
       position: relative;
       padding: .65rem 0;
@@ -81,7 +97,10 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
       &:hover::after, &[aria-current]::after { visibility: visible; }
     }
   }
-  .btn { padding: .7rem 1.25rem; }
+  .btn {
+    padding: .7rem 1.25rem;
+    @include mobile { font-size: .88rem; padding: .65rem .7rem; }
+  }
   .nav-toggle { background: none; border: none; color: $white; padding: .75rem .2rem; }
 }
 
@@ -101,17 +120,29 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
   svg { width: 1.2rem; }
 }
 
+.container {
+  @include mobile { padding-inline: 1.25rem; }
+}
+
 .intro {
   padding: clamp(1rem, 3vw, 3rem) 0 $room;
   h1 {
-    font-size: clamp(3rem, 6.15vw, 5.8rem);
+    font-size: clamp(2rem, 10.5vw, 4.9rem);
+    @include desktop { font-size: clamp(3rem, 6.15vw, 5.8rem); }
     letter-spacing: -.065em;
     font-weight: 830;
     line-height: 1.03;
     span { color: $secondary-color; }
   }
+  @include mobile {
+    .btn {
+      font-size: clamp(.92rem, 4.1vw, 1rem);
+      padding-inline: clamp(.75rem, 4vw, 1.15rem);
+    }
+  }
   .intro-copy {
     margin: 2.1rem 0 1.7rem;
+    @include mobile { margin-top: 1.5rem; }
     max-width: 43ch;
     line-height: 1.6;
     font-size: clamp(1.07rem, 1.55vw, 1.35rem);
@@ -120,15 +151,20 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 
 .snapshot {
   position: relative;
-  margin: 0 auto;
-  width: 80%;
-  max-width: 26rem;
+  margin: 4rem auto 1rem;
+  width: 85%;
+  max-width: 21rem;
   background: $white;
-  padding: 3%;
-  padding-bottom: 0;
+  padding: .7rem .7rem 0;
   color: $primary-color;
   transform: rotate(4deg);
   box-shadow: 0 1.2rem 2rem rgba($black,.18);
+  @include desktop {
+    margin: 0 auto;
+    width: 80%;
+    max-width: 26rem;
+    padding: 3% 3% 0;
+  }
   img { width: 100%; aspect-ratio: 1.07; object-fit: cover; object-position: top; display: block; }
   figcaption {
     display: flex;
@@ -136,6 +172,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
     justify-content: space-between;
     font: 400 clamp(1.1rem, 1.8vw, 1.65rem) $note-font;
     padding: .55em 0;
+    @include mobile { font-size: min(4.3vw, 1.6rem); }
     svg { width: 22%; color: $secondary-color-bold; }
   }
 }
@@ -143,11 +180,16 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 .client-strip {
   border-block: $rule;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   align-items: center;
   padding: 1rem 0;
-  gap: 2rem;
-  h2 { margin: 0; font-size: .76rem; }
+  gap: .7rem 1rem;
+  @include desktop { grid-template-columns: repeat(6, 1fr); gap: 2rem; }
+  h2 {
+    margin: 0;
+    font-size: .76rem;
+    @include mobile { font-size: .6rem; }
+  }
   img { width: 100%; max-width: 10rem; max-height: 6rem; object-fit: contain; }
 }
 
@@ -185,44 +227,7 @@ a.service-link, a.project-link {
   background: $primary-color-alt;
   color: $white;
   border: none;
+  .card-body, .card-title { color: $white; }
   .card-body { padding: 1.65rem; }
   .process-number { color: $secondary-color; font-weight: 750; }
-}
-
-@include below-lg {
-  .site-nav {
-    gap: .85rem;
-    margin-bottom: 1rem;
-    .nav-links { order: 4; width: 100%; gap: 0; justify-content: space-between; }
-  }
-  .intro h1 { font-size: clamp(2rem, 10.5vw, 4.9rem); }
-  .snapshot { width: 85%; max-width: 21rem; padding: .7rem .7rem 0; margin: 4rem auto 1rem; }
-  .client-strip { grid-template-columns: repeat(3, 1fr); gap: .7rem 1rem; }
-}
-
-@include below-sm {
-  .container { padding-inline: 1.25rem; }
-  .site-nav {
-    gap: .55rem;
-    font-size: .9rem;
-    a.wordmark { font-size: 1.22rem; gap: .25rem; svg { width: 1.5rem; } }
-    .btn { font-size: .88rem; padding: .65rem .85rem; }
-  }
-  .intro .btn { font-size: 1rem; padding-inline: 1.15rem; }
-  .intro .intro-copy { margin-top: 1.5rem; }
-  .client-strip h2 { font-size: .6rem; }
-  .snapshot figcaption { font-size: 4.3vw; }
-}
-
-.service-card .card-body, .service-card .card-title { color: $white; }
-
-@include small-phone {
-  .site-nav {
-    gap: .4rem;
-    .btn { padding-inline: .7rem; }
-    a.wordmark { font-size: 1.05rem; }
-    .nav-links { font-size: .8rem; }
-  }
-  .intro .btn { font-size: .92rem; }
-  .intro .btn { padding-inline: .75rem; }
 }
